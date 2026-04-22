@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Nikitha3003/leetcode-solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 ## Greedy
@@ -24,12 +25,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [1200-minimum-absolute-difference](https://github.com/Nikitha3003/leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
 | [1710-maximum-units-on-a-truck](https://github.com/Nikitha3003/leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Nikitha3003/leetcode-solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 ## Counting
