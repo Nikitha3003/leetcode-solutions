@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [1200-minimum-absolute-difference](https://github.com/Nikitha3003/leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Nikitha3003/leetcode-solutions/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Nikitha3003/leetcode-solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
@@ -28,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [1200-minimum-absolute-difference](https://github.com/Nikitha3003/leetcode-solutions/tree/master/1200-minimum-absolute-difference) |
@@ -42,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0169-majority-element) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Nikitha3003/leetcode-solutions/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 ## Linked List
 |  |
@@ -87,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0412-fizz-buzz) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Nikitha3003/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
